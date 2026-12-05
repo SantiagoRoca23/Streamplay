@@ -1,0 +1,258 @@
+{
+  "contenidos": [
+    [
+      "1",
+      {
+        "id_contenido": 1,
+        "titulo": "El Lago Titicaca",
+        "tipo_medio": "DOCUMENTAL",
+        "genero": "Naturaleza",
+        "anio": 2024
+      }
+    ],
+    [
+      "2",
+      {
+        "id_contenido": 2,
+        "titulo": "Callejeros del Altiplano",
+        "tipo_medio": "SERIE",
+        "genero": "Drama",
+        "anio": 2025
+      }
+    ],
+    [
+      "3",
+      {
+        "id_contenido": 3,
+        "titulo": "Cocina Andina Express",
+        "tipo_medio": "CURSO",
+        "genero": "Gastronomía",
+        "anio": 2023
+      }
+    ],
+    [
+      "4",
+      {
+        "id_contenido": 4,
+        "titulo": "Noche en La Paz",
+        "tipo_medio": "PELICULA",
+        "genero": "Thriller",
+        "anio": 2022
+      }
+    ]
+  ],
+  "licencias": [
+    [
+      "101",
+      {
+        "id_licencia": 101,
+        "id_contenido": 1,
+        "titular": "StreamPlay Bolivia",
+        "territorio": "BO",
+        "fecha_inicio": "2026-01-01",
+        "fecha_vencimiento": "2026-12-31"
+      }
+    ],
+    [
+      "102",
+      {
+        "id_licencia": 102,
+        "id_contenido": 2,
+        "titular": "Andes Media Rights",
+        "territorio": "BO-PE",
+        "fecha_inicio": "2025-06-01",
+        "fecha_vencimiento": "2027-06-01"
+      }
+    ],
+    [
+      "103",
+      {
+        "id_licencia": 103,
+        "id_contenido": 3,
+        "titular": "UPV Educa",
+        "territorio": "LATAM",
+        "fecha_inicio": "2024-03-01",
+        "fecha_vencimiento": "2027-03-01"
+      }
+    ]
+  ],
+  "catalogo": [
+    [
+      "1",
+      {
+        "_id": 1,
+        "id_contenido": 1,
+        "titulo": "El Lago Titicaca",
+        "categoria": "DOCUMENTAL",
+        "genero": "Naturaleza",
+        "anio": 2024,
+        "especificaciones": {
+          "duracion_minutos": 42,
+          "narrador": "Elsa Nina",
+          "locaciones": [
+            "Lago Titicaca",
+            "Copacabana"
+          ],
+          "tema_central": "Origen y ecosistema del lago",
+          "formato_grabacion": "4K naturaleza"
+        }
+      }
+    ],
+    [
+      "2",
+      {
+        "_id": 2,
+        "id_contenido": 2,
+        "titulo": "Callejeros del Altiplano",
+        "categoria": "SERIE",
+        "genero": "Drama",
+        "anio": 2025,
+        "especificaciones": {
+          "num_temporadas": 1,
+          "episodios_totales": 3,
+          "estado_emision": "EN_EMISION",
+          "dia_estreno": "viernes",
+          "episodios": [
+            {
+              "nro": 1,
+              "titulo": "La llegada",
+              "duracion_min": 48
+            },
+            {
+              "nro": 2,
+              "titulo": "El pacto",
+              "duracion_min": 51
+            },
+            {
+              "nro": 3,
+              "titulo": "La frontera",
+              "duracion_min": 49
+            }
+          ]
+        }
+      }
+    ],
+    [
+      "3",
+      {
+        "_id": 3,
+        "id_contenido": 3,
+        "titulo": "Cocina Andina Express",
+        "categoria": "CURSO",
+        "genero": "Gastronomía",
+        "anio": 2023,
+        "especificaciones": {
+          "nivel": "INTERMEDIO",
+          "num_modulos": 2,
+          "horas_certificacion": 8,
+          "instructor": "Carmen Quispe",
+          "evaluacion_final": true,
+          "modulos": [
+            {
+              "nro": 1,
+              "titulo": "Papa y ají",
+              "duracion_min": 25
+            },
+            {
+              "nro": 2,
+              "titulo": "Quinua real",
+              "duracion_min": 28
+            }
+          ]
+        }
+      }
+    ],
+    [
+      "4",
+      {
+        "_id": 4,
+        "id_contenido": 4,
+        "titulo": "Noche en La Paz",
+        "categoria": "PELICULA",
+        "genero": "Thriller",
+        "anio": 2022,
+        "especificaciones": {
+          "duracion_minutos": 112,
+          "clasificacion_edad": "16",
+          "director": "Diego Rojas",
+          "idiomas_audio": [
+            "es"
+          ],
+          "resolucion_max": "1080p"
+        }
+      }
+    ]
+  ],
+  "resenas": [
+    [
+      "1",
+      {
+        "_id": 1,
+        "id_resena": 1,
+        "id_contenido": 4,
+        "calificacion": 5,
+        "fecha": "2026-09-02"
+      }
+    ],
+    [
+      "2",
+      {
+        "_id": 2,
+        "id_resena": 2,
+        "id_contenido": 4,
+        "calificacion": 4,
+        "fecha": "2026-09-05"
+      }
+    ],
+    [
+      "3",
+      {
+        "_id": 3,
+        "id_resena": 3,
+        "id_contenido": 2,
+        "calificacion": 5,
+        "fecha": "2026-09-08"
+      }
+    ],
+    [
+      "4",
+      {
+        "_id": 4,
+        "id_resena": 4,
+        "id_contenido": 2,
+        "calificacion": 3,
+        "fecha": "2026-09-11"
+      }
+    ],
+    [
+      "5",
+      {
+        "_id": 5,
+        "id_resena": 5,
+        "id_contenido": 3,
+        "calificacion": 5,
+        "fecha": "2026-09-14"
+      }
+    ],
+    [
+      "6",
+      {
+        "_id": 6,
+        "id_resena": 6,
+        "id_contenido": 3,
+        "calificacion": 4,
+        "fecha": "2026-09-18"
+      }
+    ],
+    [
+      "7",
+      {
+        "_id": 7,
+        "id_resena": 7,
+        "id_contenido": 1,
+        "calificacion": 4,
+        "fecha": "2026-09-21"
+      }
+    ]
+  ]
+}

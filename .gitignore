@@ -1,0 +1,5 @@
+/.env
+/entrada/
+/evidencias/local-*.txt
+*.pem
+__pycache__/

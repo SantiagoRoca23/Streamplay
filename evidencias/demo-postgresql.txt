@@ -1,0 +1,137 @@
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE FUNCTION
+CREATE SCHEMA
+SET
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE VIEW
+CREATE PROCEDURE
+DO
+SET
+BEGIN
+CREATE TABLE
+COPY 4
+ lote |   fuente   | modo | marca_antes | marca_despues | leidas | escritas | eliminadas | destino |         ejecutado_en
+------+------------+------+-------------+---------------+--------+----------+------------+---------+-------------------------------
+    1 | contenidos | full |             |               |      4 |        4 |          0 |       4 | 2026-12-05 11:53:34.912585-04
+(1 row)
+
+COMMIT
+SET
+BEGIN
+CREATE TABLE
+COPY 3
+ lote |  fuente   | modo | marca_antes | marca_despues | leidas | escritas | eliminadas | destino |         ejecutado_en
+------+-----------+------+-------------+---------------+--------+----------+------------+---------+------------------------------
+    2 | licencias | full |             |               |      3 |        3 |          0 |       3 | 2026-12-05 11:53:35.11317-04
+(1 row)
+
+COMMIT
+SET
+BEGIN
+CREATE TABLE
+COPY 4
+ lote |  fuente  | modo | marca_antes | marca_despues | leidas | escritas | eliminadas | destino |         ejecutado_en
+------+----------+------+-------------+---------------+--------+----------+------------+---------+-------------------------------
+    3 | catalogo | full |             |               |      4 |        4 |          0 |       4 | 2026-12-05 11:53:35.310077-04
+(1 row)
+
+COMMIT
+SET
+BEGIN
+CREATE TABLE
+COPY 7
+ lote | fuente  | modo | marca_antes | marca_despues | leidas | escritas | eliminadas | destino |         ejecutado_en
+------+---------+------+-------------+---------------+--------+----------+------------+---------+-------------------------------
+    4 | resenas | full |             |             7 |      7 |        7 |          0 |       7 | 2026-12-05 11:53:35.499749-04
+(1 row)
+
+COMMIT
+SET
+BEGIN
+CREATE TABLE
+COPY 8
+ lote |  fuente   | modo | marca_antes | marca_despues | leidas | escritas | eliminadas | destino |         ejecutado_en
+------+-----------+------+-------------+---------------+--------+----------+------------+---------+-------------------------------
+    5 | licencias | full |             |               |      8 |        5 |          0 |       8 | 2026-12-05 11:53:35.690972-04
+(1 row)
+
+COMMIT
+SET
+BEGIN
+CREATE TABLE
+COPY 2
+ lote | fuente  |    modo     | marca_antes | marca_despues | leidas | escritas | eliminadas | destino |         ejecutado_en
+------+---------+-------------+-------------+---------------+--------+----------+------------+---------+-------------------------------
+    6 | resenas | incremental |           7 |             9 |      2 |        2 |          0 |       9 | 2026-12-05 11:53:35.875203-04
+(1 row)
+
+COMMIT
+SET
+BEGIN
+CREATE TABLE
+COPY 0
+ lote | fuente  |    modo     | marca_antes | marca_despues | leidas | escritas | eliminadas | destino |         ejecutado_en
+------+---------+-------------+-------------+---------------+--------+----------+------------+---------+-------------------------------
+    7 | resenas | incremental |           9 |             9 |      0 |        0 |          0 |       9 | 2026-12-05 11:53:36.033091-04
+(1 row)
+
+COMMIT
+CALL
+SET
+   fuente   |    modo     | marca_antes | marca_despues | leidas | escritas | eliminadas | destino
+------------+-------------+-------------+---------------+--------+----------+------------+---------
+ contenidos | full        |             |               |      4 |        4 |          0 |       4
+ licencias  | full        |             |               |      3 |        3 |          0 |       3
+ catalogo   | full        |             |               |      4 |        4 |          0 |       4
+ resenas    | full        |             |             7 |      7 |        7 |          0 |       7
+ licencias  | full        |             |               |      8 |        5 |          0 |       8
+ resenas    | incremental |           7 |             9 |      2 |        2 |          0 |       9
+ resenas    | incremental |           9 |             9 |      0 |        0 |          0 |       9
+(7 rows)
+
+   fuente   | origen_ingestado | nulos | formato | fuera_de_rango | duplicados
+------------+------------------+-------+---------+----------------+------------
+ catalogo   |                4 |     0 |       0 |              0 |          0
+ contenidos |                4 |     0 |       0 |              0 |          0
+ licencias  |                8 |     1 |       1 |              1 |          1
+ resenas    |                9 |     0 |       0 |              1 |          0
+(4 rows)
+
+  fuente   |          motivo          | count
+-----------+--------------------------+-------
+ licencias | CAMPO_OBLIGATORIO        |     1
+ licencias | CONTENIDO_SIN_REFERENCIA |     1
+ licencias | DUPLICADO                |     1
+ licencias | FORMATO_INVALIDO         |     1
+ licencias | FUERA_DE_RANGO           |     1
+ resenas   | FUERA_DE_RANGO           |     1
+(6 rows)
+
+   fuente   | origen_ingestado | limpias | rechazadas
+------------+------------------+---------+------------
+ catalogo   |                4 |       4 |          0
+ contenidos |                4 |       4 |          0
+ licencias  |                8 |       3 |          5
+ resenas    |                9 |       8 |          1
+(4 rows)
+
+ origen | curadas | rechazadas | diferencia
+--------+---------+------------+------------
+      8 |       3 |          5 |          0
+(1 row)
+
+DO
+DO
+ id_licencia |        titulo         | categoria  | territorio | fecha_vencimiento | dias_para_vencer | total_resenas | promedio_calificacion
+-------------+-----------------------+------------+------------+-------------------+------------------+---------------+-----------------------
+         101 | El Lago Titicaca      | DOCUMENTAL | BO         | 2026-12-31        |               26 |             2 |                  4.50
+         103 | Cocina Andina Express | CURSO      | LATAM      | 2027-03-01        |               86 |             2 |                  4.50
+(2 rows)
+
+Verificación local de streamplay_lectura: SELECT devuelve 3 filas; UPDATE recibe permission denied.
