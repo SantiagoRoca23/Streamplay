@@ -15,7 +15,7 @@ Cada fila de `semana1.consultas_curada` representa una licencia Oracle de un con
 | --- | --- |
 | E1 · Ingesta full e incremental | [Exportación Oracle](oracle/exportar.sql), [exportación MongoDB](mongo/exportar.js), [control y bitácora](sql/01_ingesta.sql), [cargador CSV](scripts/cargar.py) |
 | E2 · Limpieza y tabla curada | [Transformación](sql/03_transformacion.sql), [pruebas y reconciliación](sql/04_verificacion.sql), [consulta de negocio](sql/05_consulta_negocio.sql) |
-| Evidencia reproducible | [Datos semilla](datos-semilla/streamplay.json), [demostración](scripts/demo.py), [salida PostgreSQL](evidencias/demo-postgresql.txt) |
+| Evidencia reproducible | [Datos semilla](datos-semilla/streamplay.json), [demostración](scripts/demo.py), [salida local](evidencias/demo-postgresql.txt), [resultados en RDS](evidencias/demo-rds.md) |
 | Arquitectura, equipo y AWS | [Figura 1 y decisiones](docs/arquitectura.md), [verificación RDS](docs/rds.md), [tablero GitHub](https://github.com/users/SantiagoRoca23/projects/2) |
 
 La estructura del repositorio sigue la guía local del Laboratorio 2. La carpeta `plantilla-repositorio` del kit no estaba disponible en los materiales localizados. Los nombres de Oracle y MongoDB se tomaron de los avances del Grupo 7. La semilla reproduce el estado final documentado del CRUD Oracle y los JSON de MongoDB del Avance 3. En la semilla de reseñas se conservaron únicamente los campos necesarios para la práctica.

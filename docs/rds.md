@@ -1,6 +1,6 @@
 # Laboratorio 1 · Amazon RDS
 
-La cuenta de AWS requiere iniciar sesión para verificar la instancia del equipo. La salida de la demostración documenta PostgreSQL local. Registre aquí el identificador de la instancia, su región y la fecha de verificación cuando disponga de la sesión.
+El 5 de diciembre de 2026 se reutilizó la instancia del laboratorio anterior. Se verificaron su disponibilidad, el cifrado de almacenamiento, la restricción de acceso y las alertas de presupuesto. La prueba de Streamplay se ejecutó desde DBeaver mediante TLS. [Resultados de E1 y E2 en RDS](../evidencias/demo-rds.md)
 
 | Control | Criterio de aceptación | Evidencia |
 | --- | --- | --- |
